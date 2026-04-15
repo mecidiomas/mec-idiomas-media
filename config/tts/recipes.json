@@ -1,0 +1,61 @@
+{
+  "defaults": {
+    "languageFallback": "en-US",
+    "voiceFallback": "en-US-Neural2-F",
+    "speakingRate": 1.0,
+    "pitch": 0,
+    "volumeGainDb": 0,
+    "sampleRateHertz": 24000,
+    "audioEncoding": "MP3",
+    "ssmlTemplateFallback": "narration_basic",
+    "speakingRateByLevel": {
+      "A1": 0.88,
+      "A2": 0.95,
+      "B1": 1.0,
+      "B2": 1.03
+    },
+    "pitchByLevel": {
+      "A1": 0,
+      "A2": 0,
+      "B1": 0,
+      "B2": 0
+    }
+  },
+  "voiceRoleAliases": {
+    "N": "narrator",
+    "A": "characterA",
+    "B": "characterB"
+  },
+  "voicePresets": {
+    "en-US": {
+      "narrator": "en-US-Neural2-F",
+      "characterA": "en-US-Neural2-H",
+      "characterB": "en-US-Neural2-D"
+    },
+    "es-ES": {
+      "narrator": "es-ES-Neural2-E",
+      "characterA": "es-ES-Neural2-A",
+      "characterB": "es-ES-Neural2-F"
+    },
+    "fr-FR": {
+      "narrator": "fr-FR-Neural2-F",
+      "characterA": "fr-FR-Neural2-A",
+      "characterB": "fr-FR-Neural2-G"
+    }
+  },
+  "recipes": {
+    "default": {
+      "recipeBase": "NARRATION"
+    },
+    "NARRATION": {
+      "ssmlTemplate": "narration_basic"
+    },
+    "DIALOG": {
+      "ssmlTemplate": "dialogue_basic"
+    },
+    "PRONUNCIATION": {
+      "ssmlTemplate": "pronunciation_basic",
+      "pronunciationRateDelta": -0.07
+    }
+  }
+}

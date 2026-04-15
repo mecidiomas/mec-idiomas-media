@@ -1,0 +1,14 @@
+No additional text beyond what is explicitly requested in the prompt. 
+No random letters, no unreadable typography, no distorted characters, no extra captions, no subtitles, no decorative fonts, no logos, no watermarks, no signatures.
+Photorealistic style, hyper-realistic skin texture, visible pores, real photography, live-action look, cinematic film realism.
+Childish cartoon style, chibi, super-deformed proportions, oversized head, exaggerated big eyes, caricature style, anime style.
+Neon colors, oversaturated colors, extreme contrast, cinematic dramatic lighting, harsh shadows, strong rim lighting, dark moody lighting.
+Cluttered background, busy scene, excessive objects, visual noise, overly detailed environment.
+Low quality render, blurry image, pixelated, grainy texture, rough surfaces.
+Distorted anatomy, malformed hands, unnatural fingers, asymmetrical eyes, broken proportions.
+Extreme wide-angle lens, fisheye distortion, tilted horizon, awkward cropping.
+Large empty areas, artificial negative space, unused blank background.
+Extreme depth of field, heavy background blur.
+Highly detailed skin texture, realistic wrinkles, fabric micro-texture.
+Aggressive expression, scary face, inappropriate emotion.
+Political symbols, religious symbols, flags with ideological symbols.

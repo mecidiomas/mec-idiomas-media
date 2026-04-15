@@ -1,0 +1,5 @@
+# MEC IDIOMAS MEDIA - CORE
+# Dependências do núcleo compartilhado
+
+python-dotenv>=1.0
+pandas>=2.0

@@ -1,0 +1,6 @@
+# MEC IDIOMAS MEDIA - IMAGES
+# Geração e manipulação de imagens
+
+python-dotenv>=1.0
+pillow>=10.0
+opencv-python>=4.8

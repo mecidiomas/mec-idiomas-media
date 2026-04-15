@@ -1,0 +1,6 @@
+# MEC IDIOMAS MEDIA - CORE DEPENDENCIES
+# Dependências comuns a todos os subprojetos
+# Uso institucional – MEC Idiomas / IFRS
+
+python-dotenv>=1.0
+pandas>=2.0

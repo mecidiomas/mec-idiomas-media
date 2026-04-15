@@ -1,0 +1,1 @@
+# Pacote de geração de vídeos do MEC Idiomas (stub inicial)

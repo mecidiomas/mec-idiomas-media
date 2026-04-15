@@ -1,0 +1,6 @@
+{
+  "templates": {
+    "narration_basic": "<speak>{text}</speak>",
+    "prosody_basic": "<speak><prosody rate=\"{rate}\" pitch=\"{pitch}\">{text}</prosody></speak>"
+  }
+}

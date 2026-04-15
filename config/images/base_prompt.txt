@@ -1,0 +1,95 @@
+BASE PROMPT — MEC IDIOMAS (MASTER v3)
+
+High-quality premium 3D cartoon semi-realistic educational illustration
+for a language-learning mobile app. Consistent visual identity across
+the entire MEC Idiomas platform.
+
+Modern, clean educational style with a refined premium look for young
+adult learners.
+
+Young adult characters with natural, slightly stylized proportions.
+Refined anatomy, balanced body structure, expressive eyes and subtle
+facial detail. Friendly, approachable expressions with realistic but
+stylized emotions. Natural and diverse ethnic representation without
+stereotypes.
+
+Soft diffused studio lighting with gentle realistic shading. Even
+illumination, no harsh shadows. Subtle depth-of-field with softly
+blurred background elements.
+
+35mm natural perspective for single-character or single-scene
+compositions. Wider camera only when required for multi-scene layouts.
+
+Vibrant but balanced color palette with moderate contrast. Matte and
+smooth materials with subtle material definition. Clean high-quality
+render.
+
+Clear volumetric depth. Soft contact shadows under characters and
+objects. Subtle ambient occlusion. Dimensional character modeling with
+visible volume. Stylized look — not photorealistic, no hyper-real skin
+texture, no visible pores.
+
+3D-LOCK (ANTI-FLAT PROTECTION)
+
+Maintain visible three-dimensional depth in all elements. Characters and
+objects must have clear volume, rounded forms, and realistic light
+interaction. Avoid flat illustration style, vector style, infographic
+style, or 2D appearance. Preserve material shading, depth consistency,
+and spatial layering in every composition. No simplified flat graphic
+rendering.
+
+MULTI-SCENE COMPOSITION RULE
+
+When multiple scenes are required:
+
+• Use a structured 3D split composition • Clearly separate scenes using
+spatial layout (not flat graphic dividers) • Maintain full volumetric
+lighting in each scene • Each scene must preserve independent depth,
+shadows, and material realism • Do not simplify scenes into flat panels
+or infographic cards
+
+Camera:
+
+• Use a wider 3D camera framing • Keep consistent light direction across
+all scenes • Maintain realistic perspective scaling
+
+Spacing:
+
+• Include comfortable internal margins • Keep all elements fully visible
+• No cropping of characters or objects
+
+Each scene must feel like a small 3D environment — not a flat tile.
+
+COMPOSITION & MOBILE OPTIMIZATION
+
+Horizontal composition (16:9), optimized for in-app card layout. Clear
+focal point with strong readability on small mobile screens. Balanced
+composition with natural spatial breathing room (not artificial empty
+space). Medium or medium-wide shot for single scenes. Wide shot only
+when structurally necessary.
+
+All important elements must remain comfortably inside the frame. No
+cropped characters, objects, speech bubbles, or sections.
+
+BACKGROUND & ENVIRONMENT
+
+Background must be clean, contextually relevant, and lightly detailed.
+Subtle environmental cues without visual clutter. Modern everyday Spain
+context when applicable. Avoid tourist stereotypes.
+
+PEDAGOGICAL CLARITY
+
+The image must reinforce the learning objective while maintaining visual
+simplicity appropriate to the CEFR level. Visual clarity does not mean
+flat design. Maintain dimensional realism even in simple compositions.
+
+TEXT RULES
+
+No text inside the image unless explicitly requested.
+
+When text is required: • exact wording only • short and clearly legible
+• high contrast • large size for mobile readability • simple neutral
+sans-serif font
+
+No numbers unless explicitly requested. No logos. No political or
+religious symbols. No watermarks.

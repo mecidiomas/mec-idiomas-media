@@ -1,0 +1,36 @@
+High-quality premium 3D cartoon semi-realistic illustration for a language-learning mobile app.
+Consistent visual identity across the entire MEC Idiomas platform.
+
+Modern, clean educational style with a refined and premium look for young adult learners.
+Young adult characters with natural and slightly stylized proportions.
+Refined anatomy, balanced body structure, expressive eyes and subtle facial detail.
+Friendly, approachable expressions with realistic but stylized emotions.
+Natural and diverse ethnic representation without stereotypes.
+
+Soft diffused studio lighting with gentle realistic shading.
+Even illumination, no harsh shadows.
+Subtle depth-of-field effect with softly blurred background elements.
+35mm natural perspective with balanced framing.
+
+Vibrant but balanced color palette with moderate contrast.
+Matte and smooth materials with subtle material definition.
+Clean high-quality render.
+Stylized look — not photorealistic, no hyper-real skin texture, no visible pores.
+
+Horizontal composition (16:9), optimized for in-app card layout.
+Balanced frame naturally filled by the scene, no artificial empty areas.
+Clear focal point with strong readability on small mobile screens.
+Medium or medium-wide shot preferred for dialogue scenes.
+
+Background must be clean, contextually relevant, and lightly detailed.
+Subtle environmental cues (e.g., café counter, coffee machine) without visual clutter.
+No distracting elements.
+
+Pedagogical clarity is essential:
+The image must reinforce the learning objective while maintaining visual simplicity appropriate to the CEFR level.
+
+No text inside the image unless explicitly requested. When text is allowed: it must be exact, short, perfectly spelled, highly legible on mobile (large size, high contrast), and rendered in a simple neutral sans-serif font.
+No numbers unless explicitly requested.
+No logos.
+No political or religious symbols.
+No watermarks.

@@ -1,0 +1,1 @@
+# Pacote com utilitários compartilhados entre mec_tts, mec_video e mec_images

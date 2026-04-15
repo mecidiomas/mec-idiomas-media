@@ -1,0 +1,18 @@
+# Credenciais
+keys/**
+
+# Saídas geradas
+out/**
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Ambientes
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
